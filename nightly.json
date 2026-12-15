@@ -1,17 +1,17 @@
 {
   "channel": "nightly",
-  "version": "0.0.1-nightly.20261215",
-  "tag": "v0.0.1-nightly.20261215",
-  "commit": "8b8d6f7182bbedca0032d0824a82c0f1168838bf",
-  "published_at": "2026-12-15T09:05:05Z",
+  "version": "0.0.1-nightly.20261215.2",
+  "tag": "v0.0.1-nightly.20261215.2",
+  "commit": "3967149a730346605fc87f8b41bb8ed85697d5e9",
+  "published_at": "2026-12-15T15:56:53Z",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261215/congruent-0.0.1-nightly.20261215-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "aa2f0d50350a9291b48bea7e0187db780f9cfce745fa406e9e92ff411affd19b"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261215.2/congruent-0.0.1-nightly.20261215.2-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "14596e1c2b621d947d90a7383ccc7f311cf5e87ae956ef9eb5d267326e684df0"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261215/congruent-0.0.1-nightly.20261215-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "d4c5ff202b3af9bd7dfb598bed3f9417f7f11ff35118b8c80768df7e91f65617"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261215.2/congruent-0.0.1-nightly.20261215.2-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "64b147664cab4cf3b77be17c34894068f6d7c0c9eb974d49a2e592f5e500cf25"
     }
   }
 }
