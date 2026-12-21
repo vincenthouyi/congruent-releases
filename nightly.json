@@ -1,21 +1,21 @@
 {
   "channel": "nightly",
-  "version": "0.0.1-nightly.20261221",
-  "tag": "v0.0.1-nightly.20261221",
-  "commit": "59d8a57495d4e230b7bd8c96ec489e1410364760",
-  "published_at": "2026-12-21T18:12:49Z",
+  "version": "0.0.1-nightly.20261221.2",
+  "tag": "v0.0.1-nightly.20261221.2",
+  "commit": "0d7382dcbcc39a6b69e419566cd933572f1e4a4f",
+  "published_at": "2026-12-21T20:38:01Z",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261221/congruent-0.0.1-nightly.20261221-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "e8151f50e013a57d60ca250ee3b62b884054d91a6ad81da4472b1e95764d3082"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261221.2/congruent-0.0.1-nightly.20261221.2-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "820e09199d17b23f54686d60e18253524e5854fe6fa9c1f71e7e1ad4f31be5a8"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261221/congruent-0.0.1-nightly.20261221-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "00c1db1dbb6809d9810746464bc6d22237ce3d28a32bcff70308ae152c652850"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261221.2/congruent-0.0.1-nightly.20261221.2-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "fa4b71ddeb4fbfbb8a1bfa02cb9b3518c938cb1ff77d763b7da55fed1f4b3387"
     },
     "aarch64-apple-darwin": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261221/congruent-0.0.1-nightly.20261221-aarch64-apple-darwin.tar.gz",
-      "sha256": "abaa3e3bd745c81ce9c5fc3f5c044dbd18a9f7e6443b99672f8bc1744912c28c"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261221.2/congruent-0.0.1-nightly.20261221.2-aarch64-apple-darwin.tar.gz",
+      "sha256": "058432b9130bab845bc6959b9a44c3e9e19cd8a5ddd7304998a7e63cf1bbd961"
     }
   }
 }
