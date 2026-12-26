@@ -1,21 +1,21 @@
 {
   "channel": "nightly",
-  "version": "0.0.1-nightly.20261225",
-  "tag": "v0.0.1-nightly.20261225",
-  "commit": "fc96dd3122a816a4e04371cb542fc155c0e34ab6",
-  "published_at": "2026-12-25T18:07:38Z",
+  "version": "0.0.1-nightly.20261226",
+  "tag": "v0.0.1-nightly.20261226",
+  "commit": "58815c6f907f4d28a28c82d5a20b703968806007",
+  "published_at": "2026-12-26T17:15:59Z",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261225/congruent-0.0.1-nightly.20261225-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "0521a007566118a80553482060cdd40269608c51b2804405aad296966143eb9b"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261226/congruent-0.0.1-nightly.20261226-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "65e0531d4552ab7a9229806765f3d23ddc9afe558ca6af300b221f7dff4fc9b0"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261225/congruent-0.0.1-nightly.20261225-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "e1a4686bc60e6f69fc2af6f6168ea1abfa31d3d1d51c5703853fb6f706ab202e"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261226/congruent-0.0.1-nightly.20261226-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "56ee00203a9bb7db3c034916d5be3591a097d1ddf29d8f82d6534c94e25271d1"
     },
     "aarch64-apple-darwin": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261225/congruent-0.0.1-nightly.20261225-aarch64-apple-darwin.tar.gz",
-      "sha256": "32e6314a2cdc39268b178fda8d664d07282c1ec30decf7f6925d06286efee0de"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261226/congruent-0.0.1-nightly.20261226-aarch64-apple-darwin.tar.gz",
+      "sha256": "20b8564be8782b8e0713c0d750c2c13ef53f132ea738d7bf12fd69c8218198a0"
     }
   }
 }
