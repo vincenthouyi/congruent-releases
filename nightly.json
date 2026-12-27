@@ -1,21 +1,21 @@
 {
   "channel": "nightly",
-  "version": "0.0.1-nightly.20261226",
-  "tag": "v0.0.1-nightly.20261226",
-  "commit": "58815c6f907f4d28a28c82d5a20b703968806007",
-  "published_at": "2026-12-26T17:15:59Z",
+  "version": "0.0.1-nightly.20261227",
+  "tag": "v0.0.1-nightly.20261227",
+  "commit": "a0f67d383bc1f08f76801a10ceb9fbeb4e2e99bf",
+  "published_at": "2026-12-27T17:47:47Z",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261226/congruent-0.0.1-nightly.20261226-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "65e0531d4552ab7a9229806765f3d23ddc9afe558ca6af300b221f7dff4fc9b0"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261227/congruent-0.0.1-nightly.20261227-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "0c4509cfe29f0bd34b2ec7bed84113ff57fa7ecc0ac31f29882fd89a7c55a5bd"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261226/congruent-0.0.1-nightly.20261226-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "56ee00203a9bb7db3c034916d5be3591a097d1ddf29d8f82d6534c94e25271d1"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261227/congruent-0.0.1-nightly.20261227-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "63ec38311c603e819542236093bbc87c7abadd993065158d7d738ea025686bd1"
     },
     "aarch64-apple-darwin": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261226/congruent-0.0.1-nightly.20261226-aarch64-apple-darwin.tar.gz",
-      "sha256": "20b8564be8782b8e0713c0d750c2c13ef53f132ea738d7bf12fd69c8218198a0"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261227/congruent-0.0.1-nightly.20261227-aarch64-apple-darwin.tar.gz",
+      "sha256": "a38a3521d8b01be22ebc1445857fd5a1839135d361e4338a97f462874a6f8b23"
     }
   }
 }
