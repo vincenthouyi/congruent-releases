@@ -1,21 +1,21 @@
 {
   "channel": "nightly",
-  "version": "0.0.1-nightly.20261227",
-  "tag": "v0.0.1-nightly.20261227",
-  "commit": "a0f67d383bc1f08f76801a10ceb9fbeb4e2e99bf",
-  "published_at": "2026-12-27T17:47:47Z",
+  "version": "0.0.1-nightly.20261228",
+  "tag": "v0.0.1-nightly.20261228",
+  "commit": "83debf03190b0d1fc89162452842b09f3b215f9d",
+  "published_at": "2026-12-28T21:54:44Z",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261227/congruent-0.0.1-nightly.20261227-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "0c4509cfe29f0bd34b2ec7bed84113ff57fa7ecc0ac31f29882fd89a7c55a5bd"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261228/congruent-0.0.1-nightly.20261228-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "8dd8cb8808e1b29ca41a96e86f47fe608404c6d4f928dffb825ad5ab33178048"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261227/congruent-0.0.1-nightly.20261227-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "63ec38311c603e819542236093bbc87c7abadd993065158d7d738ea025686bd1"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261228/congruent-0.0.1-nightly.20261228-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "9f8da8801671731e28e54b8557730ef3ca5b0e571c11d404490815eb5d25c0b7"
     },
     "aarch64-apple-darwin": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261227/congruent-0.0.1-nightly.20261227-aarch64-apple-darwin.tar.gz",
-      "sha256": "a38a3521d8b01be22ebc1445857fd5a1839135d361e4338a97f462874a6f8b23"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261228/congruent-0.0.1-nightly.20261228-aarch64-apple-darwin.tar.gz",
+      "sha256": "9a27ad2ae6c213eff34323438811d2ba481aac17231c0ffdcfb204b491e23ccd"
     }
   }
 }
