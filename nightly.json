@@ -1,21 +1,21 @@
 {
   "channel": "nightly",
-  "version": "0.0.1-nightly.20261229",
-  "tag": "v0.0.1-nightly.20261229",
-  "commit": "fc622f5d0723def89201801190ea85f59feb0c5b",
-  "published_at": "2026-12-29T19:17:34Z",
+  "version": "0.0.1-nightly.20261230",
+  "tag": "v0.0.1-nightly.20261230",
+  "commit": "d2ee6076ad5455d763d885c35b9afa5bbf7542c5",
+  "published_at": "2026-12-30T18:51:44Z",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261229/congruent-0.0.1-nightly.20261229-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "191eb02c9d1145bcc63941b62b3013ef6fd24e379cc7d1942d07ef39eb1d7a4f"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261230/congruent-0.0.1-nightly.20261230-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "f13f69502f11ef6af5f77207368a867b09e23a6b9d7f319dce5b06d85a2026bc"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261229/congruent-0.0.1-nightly.20261229-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "41a4a432cad74e349e9083c32eeb9bd4f6f7fd3aaa853b73954b71124ab35eec"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261230/congruent-0.0.1-nightly.20261230-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "d7fe847c5b00b32274223ecdcedf66295866b8ccb49a51f198ee998e092ad72b"
     },
     "aarch64-apple-darwin": {
-      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261229/congruent-0.0.1-nightly.20261229-aarch64-apple-darwin.tar.gz",
-      "sha256": "a994d7b7bac139455d6a7768c1ab6142d231fef6b0071622dd8aadef0cbe7d04"
+      "url": "https://github.com/vincenthouyi/congruent-releases/releases/download/v0.0.1-nightly.20261230/congruent-0.0.1-nightly.20261230-aarch64-apple-darwin.tar.gz",
+      "sha256": "ba4814208699a92dba532c6d1bdcef5691693ae5acd0c23623cf3147047700a8"
     }
   }
 }
